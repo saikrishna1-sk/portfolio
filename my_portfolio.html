@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio - Sai Krishna</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+    }
+
+    header {
+      background-color: black;
+      text-align: center;
+      padding: 15px;
+      color: white;
+      font-weight: 600;
+      font-size: 24px;
+    }
+
+    nav ul {
+      background-color: black;
+      color: white;
+      display: flex;
+      justify-content: center;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    nav ul li {
+      padding: 12px 20px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    nav ul li:hover,
+    nav ul li.active {
+      background-color: #444;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .profile-section {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .profile-section img {
+      border-radius: 50%;
+      max-width: 200px;
+      height: auto;
+      margin-bottom: 15px;
+    }
+
+    .content {
+      max-width: 600px;
+      width: 100%;
+    }
+
+    .card {
+      background-color: whitesmoke;
+      padding: 20px;
+      margin: 15px 0;
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    button.project-btn {
+      display: block;
+      width: 100%;
+      background-color: #333;
+      color: white;
+      border: none;
+      padding: 10px;
+      margin: 8px 0;
+      font-size: 16px;
+      cursor: pointer;
+      text-align: left;
+      border-radius: 4px;
+      transition: background-color 0.3s ease;
+    }
+
+    button.project-btn:hover {
+      background-color: #555;
+    }
+
+    .project-details {
+      display: none;
+      margin-top: 5px;
+      padding: 10px;
+      background-color: #e2e2e2;
+      border-radius: 4px;
+    }
+
+    footer {
+      background-color: black;
+      text-align: center;
+      padding: 15px;
+      color: white;
+      font-weight: 600;
+      margin-top: 30px;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        flex-direction: row;
+        justify-content: center;
+      }
+
+      .profile-section {
+        margin-right: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>Sai Krishna</header>
+
+<nav>
+  <ul>
+    <li class="active">Home</li>
+    <li>About</li>
+    <li>Contact</li>
+  </ul>
+</nav>
+
+<div class="container">
+  <div class="profile-section">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.leRaZskYpTKA55a0St0tZgHaJa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Sai Krishna">
+  </div>
+
+  <div class="content">
+    <div class="card">
+      <h2>About Me</h2>
+      <p>I am a passionate Machine Learning engineer, with skills to train models and deploy them into websites or transform them into apps.</p>
+    </div>
+
+    <div class="card">
+      <h2>Projects</h2>
+
+      <button class="project-btn" onclick="toggleDetails('proj1')">Employee Salary Prediction</button>
+      <div id="proj1" class="project-details">
+        A machine learning project that predicts employee salaries using regression models based on employee data.
+      </div>
+
+      <button class="project-btn" onclick="toggleDetails('proj2')">Emotion Detection</button>
+      <div id="proj2" class="project-details">
+        An application using OpenCV and Python to detect emotions by analyzing facial expressions in real-time.
+      </div>
+
+      <button class="project-btn" onclick="toggleDetails('proj3')">Resume Analyzer</button>
+      <div id="proj3" class="project-details">
+        A full-stack project with Front-End (HTML, CSS, JS) and Back-End (Python) to parse resumes and analyze content automatically.
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Technical Skills</h2>
+      <p>C</p>
+      <p>Java</p>
+      <p>Python</p>
+      <p>Front End Web Development</p>
+      <p>React JS</p>
+    </div>
+
+    <div class="card">
+      <h2>Education</h2>
+      <p><strong>Bachelor of Technology (B.Tech)</strong> - Computer Science Enginnering (Artificial Intlligence and Machine Learning)  </p>
+      <p>Madanapalle Institute of Technologies and Sciences</p>
+      <p>Graduation Year: 2027</p>
+      <p>CGPA: 8.84/10</p>
+    </div>
+  </div>
+</div>
+
+<footer>&copy; 2025 All Rights Reserved</footer>
+
+<script>
+  function toggleDetails(id) {
+    const elem = document.getElementById(id);
+    elem.style.display = elem.style.display === 'block' ? 'none' : 'block';
+  }
+</script>
+
+</body>
+</html>
